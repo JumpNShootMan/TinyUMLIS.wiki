@@ -9,12 +9,27 @@ Se pide implementaron nuevas funcionalidades al software tinyUML, enfocada en fu
 * Implementar la inclusión del objeto “Actor” para el diagrama.
 
 
+***
+
 En los archivos, clases, funciones en los cuales se realizaron los siguientes procesos:
 
 * Búsqueda y entendimiento manual del código.
 * Buscada asistida con el comando Ctrl+Shift+f.
 * Ubicación de funciones relacionadas (go to Declaration y Find Usages)
 * Debug.
+
+La información que fue encontrada fue analizada y entendida para la correcta manipulación del código en la agregación de botones y en la implementación de funcionalidades.
+
+![](https://pbs.twimg.com/media/EJOIZrXWkAAR_XR?format=png&name=small)
+![](https://pbs.twimg.com/media/EJOIZr4WsAArog8?format=png&name=small)
+
+## Análisis de impacto
+
+Ya que las solicitudes que se desean implementar no son de gran complejidad, se intenta que las modificaciones realizadas sean lo más mínimas posibles de modo que el impacto sea el menor a nivel de código.
+
+![](https://pbs.twimg.com/media/EJOJA4PXsAMMiQP?format=png&name=900x900)
+![](https://pbs.twimg.com/media/EJOJA4QWwAA0WCq?format=png&name=900x900)
+
 
 ## Prefactoring
 El primer paso para realizar las modificaciones es la identificación de partes relacionadas del código, para nosotros estas partes fueron:
@@ -36,5 +51,14 @@ Para la creación de actores se requirió de obtener una imagen ícono respectiv
 Al actualizar y crear estas nuevas funcionalidades, se tuvo un problema ya que estaba programado, pero no funcionaban las funcionalidades. Por ello, se requiere agregar 3 comandos en el archivo de propiedades tinyuml-captions. Además, para cerrar los diagramas se tuvo el mismo problema que el anterior, donde se cambio el archivo propiedades de tinyuml-captions_de_DE . Además, se tuvo que modificar una función en AppFrame la cual es getCurrentEditor para que tinyUml se pudiera editar en los distintos diagramas agregado después de cerrarlos.  
 
 
+***
 
 
+## Anexos - Evidencias de la Implementación
+
+![](https://pbs.twimg.com/media/EJOKMxRW4AASnZf?format=png&name=small)
+![](https://pbs.twimg.com/media/EJOKMxYWoAAIBGF?format=png&name=900x900)
+![](https://pbs.twimg.com/media/EJOKMxlXsAEBtJC?format=png&name=small)
+![](https://pbs.twimg.com/media/EJOKMx0X0AAIgFD?format=png&name=small)
+
+***
