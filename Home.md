@@ -1,3 +1,5 @@
+# Wiki - Documentación para cambios del software tinyUML [Parche de calidad de vida]
+
 Se pide implementaron nuevas funcionalidades al software tinyUML, enfocada en funciones de calidad de vida al software en general.
 
 * Modificar el botón File -> New para la creación de diagramas, de tal manera que cada diagrama nuevo tenga enumeración.
@@ -7,9 +9,6 @@ Se pide implementaron nuevas funcionalidades al software tinyUML, enfocada en fu
 * Implementar el conteo de clases, componentes, paquetes y notas. Denotar el número de componente de su respectiva clase si 
   este lo tiene.
 * Implementar la inclusión del objeto “Actor” para el diagrama.
-
-
-***
 
 En los archivos, clases, funciones en los cuales se realizaron los siguientes procesos:
 
@@ -23,12 +22,19 @@ La información que fue encontrada fue analizada y entendida para la correcta ma
 ![](https://pbs.twimg.com/media/EJOIZrXWkAAR_XR?format=png&name=small)
 ![](https://pbs.twimg.com/media/EJOIZr4WsAArog8?format=png&name=small)
 
+
+***
+
+
 ## Análisis de impacto
 
 Ya que las solicitudes que se desean implementar no son de gran complejidad, se intenta que las modificaciones realizadas sean lo más mínimas posibles de modo que el impacto sea el menor a nivel de código.
 
 ![](https://pbs.twimg.com/media/EJOJA4PXsAMMiQP?format=png&name=900x900)
 ![](https://pbs.twimg.com/media/EJOJA4QWwAA0WCq?format=png&name=900x900)
+
+
+***
 
 
 ## Prefactoring
@@ -45,6 +51,9 @@ La implementación de lo anterior es la simple agregación de pocas líneas de c
 A continuación se cambio la función de asignación de características a los módulos para que reciba un parámetro numérico que poner al final del nombre del módulo que este siendo creado. Seguido a esto, modificar las funciones que son intermediarias hasta llegar a la clase donde maneja los módulos creados. Luego se modifica la clase que maneja las módulos creados para que lleve la cuenta de cuántos módulos de cada clase han sido creados, y según esto envíe un número a la función de asignación de características.
 
 Para la creación de actores se requirió de obtener una imagen ícono respectiva que represente al objeto, esta es agregada y validada en las propiedades del programa. Y se crearon las clases respectivas para su implementación.
+
+
+***
 
 
 ## Postfactoring  
